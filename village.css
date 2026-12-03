@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #2b2530;
+}
+
+/* ---------- Hero image with curved bottom ---------- */
+#bg-img {
+  height: 100vh;
+  background-image: url(images/sheninvillage.png);
+  background-size: 100% 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -10;
+  clip-path: ellipse(75% 100% at 50% 0%);
+}
+/* nav-bar */
+.nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.nav-bar a,
+ul {
+  color: #f2ece6;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  list-style: none;
+}
+.nav-logo {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: 2px;
+  text-transform: capitalize;
+}
+.nav-logo img {
+  height: 2rem;
+  width: 9rem;
+}
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f2ece6;
+  font-size: 2rem;
+}
+/* hero-section */
+.hero-img img {
+  height: 70vh;
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+.hero-content {
+  position: absolute;
+      top: 45%;
+    left: 51.5%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #f2ece6;
+  display: inline-flex;
+  gap: 140px;
+  z-index: 1;
+}
+.hero-content p {
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  color: #f2ece6;
+  text-align: center;
+  text-transform: capitalize;
+}
+.hero-content h1 {
+  font-family: "Amarante", serif;
+  font-size: 4vw;
+  line-height: 0.9;
+  letter-spacing: 3px;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+}
+.hero-button {
+  margin-top: 15px;
+  padding: 16px 40px;
+  border: none;
+  border-radius: 12px;
+  background: #f5c043;
+  color: black;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+  position: absolute;
+  z-index: 11;
+  left: 50%;
+  top: 75%;
+  transform: translate(-50%, -50%);
+  text-transform: uppercase;
+}
+/* ---------- Vision section ---------- */
+.vision-section {
+  padding: 60px 24px 10px;
+  color: #f2ece6;
+}
+
+.vision-container {
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.vision-heading {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: 34px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* line with diamonds: small at both ends, bigger in the center */
+.vision-divider {
+  position: relative;
+  height: 1px;
+  margin: 18px 0 34px;
+  background: #e0b98a;
+}
+.vision-divider::before,
+.vision-divider::after,
+.vision-diamond {
+  content: "";
+  position: absolute;
+  top: 50%;
+  background: #e0b98a;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.vision-divider::before {
+  left: 0;
+  width: 7px;
+  height: 7px;
+}
+.vision-divider::after {
+  left: 100%;
+  width: 7px;
+  height: 7px;
+}
+.vision-diamond {
+  left: 50%;
+  width: 11px;
+  height: 11px;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.vision-grid p {
+  font-size: 14px;
+  line-height: 1.7;
+  font-weight: 400;
+  color: #e8e1da;
+}
+
+.vision-grid strong {
+  font-weight: 600;
+  color: #fff;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 700px) {
+  .vision-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .vision-heading {
+    font-size: 28px;
+  }
+}
